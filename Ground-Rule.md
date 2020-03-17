@@ -6,13 +6,24 @@
 * daily scrum 
     * 끝나고 1시간 진행하기로 한다.
 
-## Repository 관리
+## Repository
 * 하나의 repo를 공유한다.
     * https://github.com/Hamill210/java-was
-* 해야할 일들을 issue에 기록한다.
-* branch는 3개가 있습니다 : Hamill, Dan, Master
-    * 각자의 branch로 작업을 하고 작업한 것을 master에 push한다.
-    * 다음 차례 사람은 master branch를 pull한다.
+### # Issue 
+#### 회고
+- 키워드와 함께 작성하고, 완성되면 Wiki 로 이동한다.
+#### Label
+- feature, Step1, Step2, 회고
+#### 제목 : 내용
+- 구현 기능 요약 : 체크박스가 포함된 상세 구현 기능
+### # Branch 관리
+|        | Local                                                        | Orgin                        | Upstream            |
+| ------ | ------------------------------------------------------------ | ---------------------------- | ------------------- |
+| URL    |                                                              | Hamill210/java-was           | code-squad/java-was |
+| Branch | 개인, Step                                                   | 개인, Step                   | master              |
+| Rule   | - 개인의 branch 에서 작업 <br />- 필요시 서로의 branch 를 pull | - 완성된 기능만 Step 에 push | Sqush 후 PR         |
+
+  - 소스의 교환은 각자의 branch 에서 한다.
 
 ## 커밋 메세지 가이드
 ### Commit Type
