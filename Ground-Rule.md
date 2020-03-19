@@ -8,7 +8,7 @@
 * daily scrum 
     * 끝나고 1시간 진행하기로 한다.
 
-## Repository
+# Repository
 * 하나의 repo를 공유한다.
     * https://github.com/Hamill210/java-was
 ### # Issue 
@@ -27,7 +27,7 @@
 
   - 소스의 교환은 각자의 branch 에서 한다.
 
-## 커밋 메세지 가이드
+# 커밋 메세지 가이드
 ### # Header
 #### Commit Type
 * feat : 새로운 기능 추가
@@ -59,7 +59,7 @@ feat : index page 구현
 associate with #1
 ```
 
-## PR Guide 
+# PR Guide 
 > # Title 
 
 ### [Hamill&Dan][HTTP 웹서버 구현하기] Step1 Submit
