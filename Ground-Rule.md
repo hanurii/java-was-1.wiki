@@ -58,3 +58,18 @@ feat : index page 구현
 
 associate with #1
 ```
+
+## PR Guide 
+> # Title 
+
+### [Hamill&Dan][HTTP 웹서버 구현하기] Step1 Submit
+ <br> <br>
+
+> # Contents
+## HTTP 웹서버 구현하기
+### # Step 1 기능 구현 완료
+- [x] Index 파일 읽기  
+- [x] 회원가입 구현 
+- [x] 로그인 구현 
+- [x] 사용자 목록 페이지 구현 
+- [x] Stylesheet 지원 구현 
