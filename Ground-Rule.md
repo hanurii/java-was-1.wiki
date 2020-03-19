@@ -27,18 +27,33 @@
   - 소스의 교환은 각자의 branch 에서 한다.
 
 ## 커밋 메세지 가이드
-### Commit Type
+### # Header
+#### Commit Type
 * feat : 새로운 기능 추가
 * refactor : 코드 리팩토링
 
-### 꼬리말 footer
-* associate with : #이슈번호
+#### Subject
+변경된 내용 요약
 
+### # Body
+- 변경된 파일명 : 메소드명
+  - 변경된 내용 상세
+
+### # Footer
+* associate with #이슈번호
+
+```
+Commit Type : Subject
+
+Body
+
+Footer
+```
 ```aidl
 feat : index page 구현
 
-- 페이지 호출
-    - /resource/index.html 호출
+- index.java : returnIndex()
+    - return 값으로 /resource/index.html 전달
 
-associate with : #1
+associate with #1
 ```
